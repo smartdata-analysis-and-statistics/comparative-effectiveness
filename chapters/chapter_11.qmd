@@ -1,0 +1,30 @@
+---
+author:
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+  - name: Natalie Dennis
+    affiliations:
+      - name: Daiichi Sankyo
+  - name: Dimitris Mavridis
+    affiliations:
+      - name: Department of Primary Education, University of Ioannina
+  - name: Aurélie Bardet
+    affiliations:
+      - name: Daiichi Sankyo
+  - name: Sofia Dias
+    affiliations:
+      - name: University of York
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 11 — Principles of Meta-Analysis and Indirect Treatment Comparisons {.unnumbered}
+
+## Abstract {.unnumbered}
+
+This chapter presents an overview of methods for synthesizing treatment effect estimates from randomized clinical trials, with a focus on indirect treatment comparisons and network meta-analysis. It covers techniques for combining aggregate-level data, including methods to adjust for treatment-effect modifiers and evaluate multiple treatments within a connected network. Key methods covered include pairwise meta-analysis, meta-regression, the Bucher method, network meta-analysis (NMA), matching-adjusted indirect comparisons (MAIC), simulated treatment comparisons (STC), and multilevel network meta-regression (ML-NMR). Real-world examples illustrate these methods and highlight best practices for generating robust and interpretable results.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-11/principles-meta-analysis-indirect-treatment-comparisons-thomas-debray-natalie-dennis-dimitris-mavridis-aur%C3%A9lie-bardet-sofia-dias)

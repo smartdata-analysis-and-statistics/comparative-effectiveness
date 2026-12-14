@@ -1,0 +1,21 @@
+---
+author:
+  - name: Tri-Long Nguyen
+    affiliations:
+      - name: Department of Public Health, University of Copenhagen
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 9 — Confounding Adjustment Using Prognostic Score Methods {.unnumbered}
+
+## Abstract {.unnumbered}
+
+In a previous chapter, techniques for confounding adjustment using the propensity score have been presented. These methods rely on modeling the expected value (or probability) of the treatment given the confounding variables. As an alternative, this chapter will elaborate on the “prognostic analogue of the propensity score”, that is, a confounder summary score, which models the expected value of the outcome (instead of the treatment) given the confounders. We will show under which conditions the use of the prognostic score (also called disease risk score) can be advantageous when estimating treatment effects in non-randomized data. Then, we will discuss and present techniques that make use of both the propensity score and the prognostic score, including methods that are so-called doubly robust for treatment effect estimation.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-9/confounding-adjustment-using-prognostic-score-methods-tri-long-nguyen-thomas-debray)

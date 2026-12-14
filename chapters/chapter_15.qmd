@@ -1,0 +1,30 @@
+---
+author:
+  - name: Valentijn de Jong
+    affiliations:
+      - name: Julius Center for Health Sciences and Primary Care, University Medical Center Utrecht, Utrecht University
+  - name: Timo Brakenhoff
+    affiliations:
+      - name: Julius Clinical
+  - name: Harlan Campbell
+    affiliations:
+      - name: University of British Columbia
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+  - name: Paul Gustafson
+    affiliations:
+      - name: Department of Statistics, University of British Columbia
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 15 — Dealing with Measurement Error {.unnumbered}
+
+## Abstract {.unnumbered}
+
+When estimating treatment effects in real-world data (RWD), it is common to assume that exposures, confounders, mediators and treatment-effect modifiers are measured accurately and similarly across data sources, (sub)populations and treatment groups. Although variable definitions and measurement methods can be standardized when designing prospective cohort studies, their quality and definitions can vary greatly when data are collected without a specific research aim. This situation typically arises in administrative databases and/or patient registries. In this chapter, we illustrate common examples of measurement error, we give a brief overview of the types of measurement error and explain how their presence may impact estimates of real-world effectiveness or safety. Subsequently, we discuss statistical methods to adjust for measurement error, and explain how they can be implemented when RWD from multiple studies are available. Examples will be used to illustrate the main methods.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-15/dealing-measurement-error-valentijn-de-jong-timo-brakenhoff-harlan-campbell-thomas-debray-paul-gustafson)

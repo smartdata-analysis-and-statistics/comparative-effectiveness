@@ -31,7 +31,7 @@ execute:
 bibliography: 'https://api.citedrive.com/bib/0d25b38b-db8f-43c4-b934-f4e2f3bd655a/references.bib?x=eyJpZCI6ICIwZDI1YjM4Yi1kYjhmLTQzYzQtYjkzNC1mNGUyZjNiZDY1NWEiLCAidXNlciI6ICIyNTA2IiwgInNpZ25hdHVyZSI6ICI0MGFkYjZhMzYyYWE5Y2U0MjQ2NWE2ZTQzNjlhMWY3NTk5MzhhNzUxZDNjYWIxNDlmYjM4NDgwOTYzMzY5YzFlIn0=/bibliography.bib'
 ---
 
-# Chapter 20 — Visualization and interpretation of individualized treatment rule results {.unnumbered}
+# Chapter 20 — Visualization and Interpretation of Individualized Treatment Rule Results {.unnumbered}
 
 In this tutorial, we walk through the R code used to implement the precision medicine methods and generate the visualizations presented in the corresponding chapter of the book. Our focus is on explaining the implementation and helping readers understand the code, rather than providing a detailed interpretation of the results, which is discussed in the book.
 

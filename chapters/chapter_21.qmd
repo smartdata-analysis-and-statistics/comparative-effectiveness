@@ -1,0 +1,30 @@
+---
+author:
+  - name: Gabrielle Simoneau
+    affiliations:
+      - name: Biogen Canada
+  - name: Alf Scotland
+    affiliations:
+      - name: Biogen Digital Health
+  - name: Fatta B. Nahab
+    affiliations:
+      - name: Biogen Digital Health
+  - name: Shibeshih Belachew
+    affiliations:
+      - name: Biogen Digital Health
+  - name: Carl de Moor
+    affiliations:
+      - name: GlaxoSmithKline
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 21 — Digital Health in Real-World Data: Challenges and Opportunities {.unnumbered}
+
+## Abstract {.unnumbered}
+
+This chapter focuses on data collected from digital health technology tools (DHTT) such as smartphones, tablets, and wearable sensors. It discusses the opportunities offered by sensor-derived digital outcome measurements over traditional clinical outcomes. It describes the verification and validation steps needed to ensure that the digital outcome measurements derived from DHTTs are both trustworthy and relevant for comparative effectiveness and personalized medicine research. It then gives an overview of some statistical challenges associated with digital outcome measures, including the impact of low signal-to-noise ratio of frequent digital assessments and the curse of dimensionality with high-dimensional feature spaces. Throughout the chapter, examples of digital outcome measurements in Parkinson's disease, multiple sclerosis, and cardiovascular diseases are used.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-21/digital-health-real-world-data-challenges-opportunities-gabrielle-simoneau-alf-scotland-fatta-nahab-shibeshih-belachew-carl-de-moor)
