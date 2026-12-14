@@ -1,0 +1,22 @@
+---
+author:
+  - name: "Amr Makady"
+    affiliations:
+      - name: "The Janssen Pharmaceutical Companies of Johnson & Johnson"
+  - name: "Thomas P.A. Debray"
+    affiliations:
+      - name: "Smart Data Analysis and Statistics"
+  - name: "Grammati Sarri"
+    affiliations:
+      - name: "Cytel"
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 1 — Introduction to RWD and RWE for Decision-Making in Healthcare {.unnumbered}
+
+## Abstract {.unnumbered}
+
+This chapter introduces the principles of comparative effectiveness research. It explains the role and merits of randomized clinical trials and discusses why their implementation may not always be feasible or timely, or may yield insufficient evidence for decision-making when assessing the real-world effectiveness and safety of treatments. Subsequently, the chapter will describe the potential gap between the effect of treatments in controlled conditions versus in everyday practice, referred to as the efficacy-effectiveness gap. It will then discuss the relevance of real-world data (RWD) and real-world evidence (RWE) to address this gap and touch upon some challenges associated with this. Provided that many types of RWD exist, a distinction is made between their respective sources (e.g., electronic healthcare records) and study designs generating RWE (e.g., non-interventional studies). Finally, the aim and outline of the book are summarized.

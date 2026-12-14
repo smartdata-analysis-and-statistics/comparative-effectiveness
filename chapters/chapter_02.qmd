@@ -1,0 +1,30 @@
+---
+author:
+  - name: Christina Read
+    affiliations:
+      - name: "Utrecht University"
+  - name: Jamie Elvidge
+    affiliations:
+      - name: "National Institute for Health and Care Excellence (NICE)"
+  - name: Jeremy Dietz
+    affiliations:
+      - name: "National Institute for Health and Care Excellence (NICE)"
+  - name: Konstantina Chalkou
+    affiliations:
+      - name: "nstitute of Social and Preventive Medicine (ISPM), University of Bern"
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: "Smart Data Analysis and Statistics"
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 2 — Case Studies {.unnumbered}
+
+## Abstract {.unnumbered}
+
+This chapter introduces five case studies that will be used throughout the book to illustrate the use of real-world data in comparative effectiveness and personalized medicine research. These case studies involve a variety of disease areas including multiple sclerosis, coronary artery disease, adult depression, rheumatoid arthritis, and COVID-19.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-2/case-studies-christina-read-jamie-elvidge-jeremy-dietz-konstantina-chalkou-thomas-debray)

@@ -1,0 +1,25 @@
+---
+author:
+  - name: Xavier Kurz
+  - name: Jeremy Dietz
+    affiliations:
+      - name: National Institute for Health and Care Excellence (NICE)
+  - name: Dalia Dawoud
+    affiliations:
+      - name: National Institute for Health and Care Excellence (NICE)
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 22 — Considerations for Using Real-World Evidence in Regulatory and Reimbursement Decision-Making {.unnumbered}
+
+## Abstract {.unnumbered}
+
+In recent years, the role of real-world evidence (RWE) in regulatory decision-making has gained significant attention due to the growing availability of real-world data (RWD) and the limitations of randomized controlled trials (RCTs). While RCTs remain the gold standard for evaluating the safety and efficacy of new medicines, they are often costly, time-consuming, and may lack generalizability to broader patient populations. As a result, regulatory agencies are increasingly looking to RWE as a complementary source of evidence that can provide insights into the use, safety, and effectiveness of medicines in real-world settings.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-22/considerations-using-real-world-evidence-regulatory-reimbursement-decision-making-xavier-kurz-jeremy-dietz-dalia-dawoud-thomas-debray)

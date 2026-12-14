@@ -1,0 +1,30 @@
+---
+author:
+  - name: Tri-Long Nguyen
+    affiliations:
+      - name: Department of Public Health, University of Copenhagen
+  - name: Jessica L. Rohmann
+    affiliations:
+      - name: Institute of Public Health, Charité, Universitätsmedizin Berlin
+  - name: Tat Thang Vo
+    affiliations:
+      - name: The Wharton School, The University of Pennsylvania
+  - name: Robert W. Platt
+    affiliations:
+      - name: School of Population and Global Health, McGill University
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 5 — Understanding and Defining Causal Effects {.unnumbered}
+
+## Abstract {.unnumbered}
+
+This chapter introduces the concept of estimands – i.e., the quantities to be estimated – that are used in comparative effectiveness research. It clarifies the definition of marginal and conditional treatment effects, and shows how estimands highly depend on the definition of both the treatment to be evaluated and the target population. This chapter discusses common treatment effects of interest, such as the average treatment effect in the entire population (ATE), the average treatment effect in the treated population (ATT), or the average treatment effect in the control population (ATC), in the context of real-world evidence generation.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-5/understanding-defining-causal-effects-tri-long-nguyen-jessica-rohmann-tat-thang-vo-robert-platt-thomas-debray)

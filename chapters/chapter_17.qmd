@@ -1,0 +1,27 @@
+---
+author:
+  - name: Jeroen Hoogland
+    affiliations:
+      - name: Amsterdam UMC
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+  - name: Guillaume Desachy
+    affiliations:
+      - name: Pierre Fabre Group
+  - name: Tri-Long Nguyen
+    affiliations:
+      - name: Department of Public Health, University of Copenhagen
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 17 —Introduction to Methods for Personalizing Medicine {.unnumbered}
+
+## Abstract {.unnumbered}
+
+After highlighting the need to address the gap between evidence of average treatment effects and personalized clinical decision-making, this chapter focuses on methods incorporating patient characteristics to tailor treatment decision-making. After introducing the role of biomarkers in personalizing medicine at the pre-market authorization phase, this chapter focuses more extensively on methods for personalizing approved treatments, specifically by predicting what is often referred to as ‘individualized treatment effects'.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-17/introduction-methods-personalizing-medicine-jeroen-hoogland-thomas-debray-guillaume-desachy-tri-long-nguyen)

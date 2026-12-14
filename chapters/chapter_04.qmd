@@ -1,0 +1,21 @@
+---
+author:
+  - name: Tri-Long Nguyen
+    affiliations:
+      - name: Department of Public Health, University of Copenhagen
+  - name: Katrine Strandberg-Larsen
+    affiliations:
+      - name: Department of Public Health, University of Copenhagen
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 4 — Introduction to Directed Acyclic Graphs (DAGs) for Bias Visualization {.unnumbered}
+
+## Abstract {.unnumbered}
+
+Directed Acyclic Graphs (DAGs) are a useful tool to visualize the assumed relationship between variables. By mapping variables and visualizing causal structures, DAGs are particularly helpful to researchers who aim to explore the effectiveness of treatments on health outcomes, as DAGs help identify the role of covariates that need to be taken into account in the analysis, along with the treatment variables and the outcomes. This chapter will introduce the basic terminology of variables and illustrate how DAGs can help researchers visualize common sources of bias (e.g. confounding, selection and measurement error) that need to be addressed when analyzing treatment effectiveness.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-4/introduction-directed-acyclic-graphs-dags-bias-visualization-tri-long-nguyen-katrine-strandberg-larsen)

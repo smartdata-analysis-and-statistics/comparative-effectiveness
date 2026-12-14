@@ -1,0 +1,24 @@
+---
+author:
+  - name: Robert W. Platt
+    affiliations:
+      - name: School of Population and Global Health, McGill University. Montreal, Canada
+  - name: Putri W. Novianti
+    affiliations:
+      - name: Siena Clinical. Jakarta, Indonesia
+  - name: Rubiya Akter
+    affiliations:
+      - name: Lady Davis Institute for Medical Research, Montreal, Canada
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 16 — The Role of Machine Learning in Real-World Evidence Generation {.unnumbered}
+
+## Abstract {.unnumbered}
+
+This chapter discusses the role of machine learning (ML) and other computationally intensive tools and their use in RWD. Machine learning can be thought of as a collection of computational methods or algorithms that can be used to generate predictions or to cluster observations into similar subgroups. These tools can be incorporated into analysis of RWD to ascertain patterns, identify homogeneous subgroups, and, with appropriate considerations, to improve efficiency and reduce bias in comparative effectiveness and safety research. This chapter considers problems and methods in which machine learning can potentially improve inference, and others in which the use of ML should be avoided.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-16/role-machine-learning-real-world-evidence-generation-robert-platt-putri-novianti-rubiya-akter)

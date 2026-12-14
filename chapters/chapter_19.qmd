@@ -1,0 +1,30 @@
+---
+author:
+  - name: Le Thi Phuong Thao
+    affiliations:
+      - name: School of Public Health and Preventive Medicine, Monash university
+  - name: Orestis Efthimiou
+    affiliations:
+      - name: Institute of Primary Health Care (BIHAM), University of Bern
+  - name: Tibor V. Varga
+    affiliations:
+      - name: Department of Public Health, University of Copenhagen
+  - name: Jeroen Hoogland
+    affiliations:
+      - name: Amsterdam UMC
+  - name: Thomas P.A. Debray
+    affiliations:
+      - name: Smart Data Analysis and Statistics
+format:
+  html:
+    toc: false
+number-sections: false
+---
+
+# Chapter 19 — Validation of Prediction Models for Patient Outcomes and Individualized Treatment Effect {.unnumbered}
+
+## Abstract {.unnumbered}
+
+In this chapter we discuss statistical methods to evaluate the performance of treatment effect models. We first explain the principles of prediction model validation and highlight common metrics of model performance. Subsequently, we explain additional issues of relevance when assessing the accuracy of treatment benefit predictions. To this purpose, we start out from a setting where RCT data are available for model validation, and distinguish between the evaluation of prognostic outcomes, and estimates of absolute treatment benefit. We discuss various measures of model performance, including discrimination, and calibration. In the context of data from multiple sources, we introduce internal-external cross-validation as a framework to assess the generalizability of model predictions. Finally, we touch upon recent developments with respect to the importance and evaluation of model fairness.
+
+[View the chapter online](https://www.taylorfrancis.com/chapters/mono/10.1201/9781003300809-19/validation-prediction-models-patient-outcomes-individualized-treatment-effect-le-thi-phuong-thao-orestis-efthimiou-tibor-varga-jeroen-hoogland-thomas-debray)

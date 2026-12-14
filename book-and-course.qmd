@@ -1,0 +1,47 @@
+---
+format:
+  html:
+    toc: false
+---
+
+# Book and Course Resources {.unnumbered}
+
+This collection of vignettes accompanies chapters of *Comparative Effectiveness and Personalized Medicine Research Using Real-World Data*. The full book provides the broader methodological context, while the online course offers additional learning materials.
+
+## The book
+
+::: {.columns .v-center}
+::: {.column width="35%"}
+![](resources/book-course/book-cover.png){fig-alt="Cover of the book Comparative Effectiveness and Personalized Medicine Research Using Real-World Data" width="85%"}
+:::
+
+::: {.column width="65%"}
+**Comparative Effectiveness and Personalized Medicine Research Using Real-World Data**
+
+Edited by Thomas P. A. Debray, Tri-Long Nguyen, and Robert W. Platt
+
+The book covers methods for comparative effectiveness and personalized medicine research using real-world data. Readers can refer to the corresponding book chapters for background, methodological discussion, and interpretation beyond the worked examples provided here.
+
+[View the book on Taylor & Francis](https://www.taylorfrancis.com/books/edit/10.1201/9781003300809/comparative-effectiveness-personalized-medicine-research-using-real-world-data-thomas-debray-tri-long-nguyen-robert-platt)
+:::
+:::
+
+## Free online course
+
+::: {.columns .v-center}
+::: {.column width="35%"}
+![](resources/book-course/course-page.png){fig-alt="Screenshot of the free online course page" width="100%"}
+:::
+
+::: {.column width="65%"}
+A free companion course is available through Smart Data Analysis and Statistics (SDAS). It provides another way to engage with the topics covered in the book alongside these R vignettes.
+
+[Access the free course](https://sdas.thinkific.com/courses/rwd-book)
+:::
+:::
+
+---
+
+## Using these vignettes
+
+The chapters in this site contain R examples for the topics where vignette source files are available. They are supplementary materials rather than a replacement for the full book or course. Chapter numbers follow the corresponding chapters in the main book.
